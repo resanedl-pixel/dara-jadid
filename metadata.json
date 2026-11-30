@@ -1,0 +1,6 @@
+{
+  "name": "DARA Unity UI Kit",
+  "description": "استودیو خروجی PNG لایه‌باز و 9-Slice رابط کاربری بازی DARA برای موتور بازی‌سازی یونیتی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
